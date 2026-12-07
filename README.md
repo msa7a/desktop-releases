@@ -1,4 +1,25 @@
-# msa7a-desktop-releases
+# Msa7a Desktop — Releases
 
-Public release artifacts (installers + update feed) for msa7a-desktop.
-Source code stays in the private msa7a-desktop repo. Releases here are created by CI from msa7a-desktop tags.
+Download Msa7a for Windows, macOS, and Linux. This repo holds only installers and the update feed — the source code lives in the private `msa7a-desktop` repo, and releases here are published automatically by CI from its tags.
+
+## Already have Msa7a?
+
+No need to download anything — open **Settings → Check for updates** in the app. It downloads the latest version and installs it on restart.
+
+## Latest — v0.4.7
+
+| Platform | Download |
+| --- | --- |
+| Windows | [Msa7a-Setup-0.4.7.exe](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.7/Msa7a-Setup-0.4.7.exe) (152 MB) |
+| macOS (Apple Silicon) | [Msa7a-0.4.7-arm64.dmg](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.7/Msa7a-0.4.7-arm64.dmg) (176 MB) |
+| Linux | [Msa7a-0.4.7.AppImage](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.7/Msa7a-0.4.7.AppImage) (183 MB) |
+
+## All versions
+
+| Version | Release page |
+| --- | --- |
+| v0.4.7 | [v0.4.7](https://github.com/msa7a/msa7a-desktop-releases/releases/tag/v0.4.7) |
+
+See [all releases](https://github.com/msa7a/msa7a-desktop-releases/releases) — each release page lists its installers and update files (`latest.yml`, `latest-mac.yml`, `latest-linux.yml`).
+
+> Note: installers are currently unsigned, so Windows / macOS may show a security warning on first install.
