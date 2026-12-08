@@ -1,28 +1,29 @@
 # Msa7a Desktop — Releases
 
-Download Msa7a for Windows, macOS, and Linux. This repo holds only installers and the update feed — the source code lives in the private `msa7a-desktop` repo, and releases here are published automatically by CI from its tags.
+Download Msa7a for Windows, macOS, and Linux. This repo holds only installers and the update feed — the source code lives in the private `msa7a/desktop` repo, and releases here are published automatically by CI from its tags.
 
 ## Already have Msa7a?
 
 No need to download anything — open **Settings → Check for updates** in the app. It downloads the latest version and installs it on restart.
 
-## Latest — v0.4.10
+## Latest — v0.4.11
 
 | Platform | Download |
 | --- | --- |
-| Windows | [Msa7a-Setup-0.4.10.exe](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.10/Msa7a-Setup-0.4.10.exe) (152 MB) |
-| macOS (Apple Silicon) | [Msa7a-0.4.10-arm64.dmg](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.10/Msa7a-0.4.10-arm64.dmg) (175 MB) |
-| Linux | [Msa7a-0.4.10.AppImage](https://github.com/msa7a/msa7a-desktop-releases/releases/download/v0.4.10/Msa7a-0.4.10.AppImage) (183 MB) |
+| Windows | [Msa7a-Setup-0.4.11.exe](https://github.com/msa7a/desktop-releases/releases/download/v0.4.11/Msa7a-Setup-0.4.11.exe) (152 MB) |
+| macOS (Apple Silicon) | [Msa7a-0.4.11-arm64.dmg](https://github.com/msa7a/desktop-releases/releases/download/v0.4.11/Msa7a-0.4.11-arm64.dmg) (175 MB) |
+| Linux | [Msa7a-0.4.11.AppImage](https://github.com/msa7a/desktop-releases/releases/download/v0.4.11/Msa7a-0.4.11.AppImage) (183 MB) |
 
 ## All versions
 
 | Version | Release page |
 | --- | --- |
-| v0.4.10 | [v0.4.10](https://github.com/msa7a/msa7a-desktop-releases/releases/tag/v0.4.10) |
-| v0.4.9 | [v0.4.9](https://github.com/msa7a/msa7a-desktop-releases/releases/tag/v0.4.9) |
-| v0.4.8 | [v0.4.8](https://github.com/msa7a/msa7a-desktop-releases/releases/tag/v0.4.8) |
-| v0.4.7 | [v0.4.7](https://github.com/msa7a/msa7a-desktop-releases/releases/tag/v0.4.7) |
+| v0.4.11 | [v0.4.11](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.11) |
+| v0.4.10 | [v0.4.10](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.10) |
+| v0.4.9 | [v0.4.9](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.9) |
+| v0.4.8 | [v0.4.8](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.8) |
+| v0.4.7 | [v0.4.7](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.7) |
 
-See [all releases](https://github.com/msa7a/msa7a-desktop-releases/releases) — each release page lists its installers and update files (`latest.yml`, `latest-mac.yml`, `latest-linux.yml`).
+See [all releases](https://github.com/msa7a/desktop-releases/releases) — each release page lists its installers and update files (`latest.yml`, `latest-mac.yml`, `latest-linux.yml`).
 
 > Note: installers are currently unsigned, so Windows / macOS may show a security warning on first install.
