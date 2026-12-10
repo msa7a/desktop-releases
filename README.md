@@ -6,18 +6,19 @@ Download Msa7a for Windows, macOS, and Linux. This repo holds only installers an
 
 No need to download anything — open **Settings → Check for updates** in the app. It downloads the latest version and installs it on restart.
 
-## Latest — v0.4.12
+## Latest — v0.4.13
 
 | Platform | Download |
 | --- | --- |
-| Windows | [Msa7a-Setup-0.4.12.exe](https://github.com/msa7a/desktop-releases/releases/download/v0.4.12/Msa7a-Setup-0.4.12.exe) (152 MB) |
-| macOS (Apple Silicon) | [Msa7a-0.4.12-arm64.dmg](https://github.com/msa7a/desktop-releases/releases/download/v0.4.12/Msa7a-0.4.12-arm64.dmg) (175 MB) |
-| Linux | [Msa7a-0.4.12.AppImage](https://github.com/msa7a/desktop-releases/releases/download/v0.4.12/Msa7a-0.4.12.AppImage) (183 MB) |
+| Windows | [Msa7a-Setup-0.4.13.exe](https://github.com/msa7a/desktop-releases/releases/download/v0.4.13/Msa7a-Setup-0.4.13.exe) (152 MB) |
+| macOS (Apple Silicon) | [Msa7a-0.4.13-arm64.dmg](https://github.com/msa7a/desktop-releases/releases/download/v0.4.13/Msa7a-0.4.13-arm64.dmg) (175 MB) |
+| Linux | [Msa7a-0.4.13.AppImage](https://github.com/msa7a/desktop-releases/releases/download/v0.4.13/Msa7a-0.4.13.AppImage) (183 MB) |
 
 ## All versions
 
 | Version | Release page |
 | --- | --- |
+| v0.4.13 | [v0.4.13](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.13) |
 | v0.4.12 | [v0.4.12](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.12) |
 | v0.4.11 | [v0.4.11](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.11) |
 | v0.4.10 | [v0.4.10](https://github.com/msa7a/desktop-releases/releases/tag/v0.4.10) |
